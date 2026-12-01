@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://finpixelgames.github.io/sitemap.xml
