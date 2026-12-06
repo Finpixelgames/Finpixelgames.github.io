@@ -11,6 +11,15 @@
       "url": "https://play.google.com/store/apps/details?id=com.finpixel.yourhockeycareer"
     },
     {
+      "id": "cubbles",
+      "name": "Cubbles",
+      "icon": "cubbles-icon.png",
+      "status": "test",
+      "desc": "Spin the cube, launch bubbles and pop every color. A bright, relaxing 3D puzzle.",
+      "url": "cubbles.html",
+      "cta": "Join the closed test"
+    },
+    {
       "id": "sandrox",
       "name": "SANDROX",
       "icon": "sandrox-icon.png",
