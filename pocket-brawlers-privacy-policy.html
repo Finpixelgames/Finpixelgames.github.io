@@ -28,7 +28,7 @@
     <main>
         <p class="subtitle">Pocket Brawlers</p>
         <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: November 23, 2026</p>
+        <p class="updated">Last updated: December 11, 2026</p>
 
         <h2>1. Introduction</h2>
         <p>Pocket Brawlers is made by FinPixel Games, a Finnish game studio. This Privacy Policy explains what information Pocket Brawlers collects, why, and how you can control it.</p>
@@ -65,6 +65,15 @@
         <h3>2.5 Google Play Games Services: cloud save</h3>
         <p>If you're signed in to Play Games on your device, Pocket Brawlers stores a copy of your save file (section 2.1) in Play Games saved games, under your own Google account, together with a short summary (house name, number of floors and tenants, coins and the time it was saved). When you install the game again, on a new device or on PC, the game can then offer to restore your house. This involves your Play Games sign-in state and the saved game. We don't see or store this copy ourselves. You can sign in or check your cloud save in Settings &rarr; Google Play Games, and delete saved games in your Google Account's Play Games settings. Pocket Brawlers has no leaderboards or achievements, so nothing about you is shown to other players through Play Games.</p>
 
+        <h3>2.6 Friend invites</h3>
+        <p>You can invite friends from the INVITE button. Nothing is sent for invites until you open the invite window, enter a friend's code, or install the game from a friend's invite link.</p>
+        <ul>
+            <li><strong>Your invite code:</strong> when you open the invite window, our server creates a short code for your online house account (section 2.2). The invite you share contains the code, your nickname and a link to the game on Google Play. You choose where to share it; the game only opens your phone's share menu (on PC the invite is copied to the clipboard).</li>
+            <li><strong>Invite link:</strong> when you install the game from a friend's link, Google Play's Install Referrer tells the game which code was in the link. The game reads it only on the first launches. You can also type a code yourself.</li>
+            <li><strong>What the server stores:</strong> which account used which code and when, whether the new player built floor 3, and which rewards the inviter has collected. The inviter sees the new player's nickname when the reward arrives, and the new player sees the inviter's nickname.</li>
+        </ul>
+        <p>Invites are stored with Supabase in the EU together with the online house (section 2.2) and are used only to give invite rewards. Deleting your online house (Settings &rarr; Delete my online house) also deletes your invite code and removes your name from the invites you sent.</p>
+
         <hr class="divider">
 
         <h2>3. Third-Party Services</h2>
@@ -74,6 +83,16 @@
                 <td>Supabase (EU, Stockholm)</td>
                 <td>House Call: online house and visits (section 2.2)</td>
                 <td>Random account ID, nickname, house name, house snapshot, visits, friends list, blocks, name reports</td>
+            </tr>
+            <tr>
+                <td>Supabase (EU, Stockholm)</td>
+                <td>Friend invites (section 2.6)</td>
+                <td>Account ID, invite code, which code was used and when, floor 3 reached, rewards collected</td>
+            </tr>
+            <tr>
+                <td>Google Play Install Referrer</td>
+                <td>Recognizing an install from a friend's invite link (section 2.6)</td>
+                <td>The invite code in the link, read on the first launches</td>
             </tr>
             <tr>
                 <td>Supabase (EU data center)</td>
@@ -106,14 +125,14 @@
         <hr class="divider">
 
         <h2>4. Children</h2>
-        <p>Pocket Brawlers is a general audience game and is not directed at children under 13. We don't knowingly collect personal information from children. The online house (section 2.2) contains only a nickname and house name chosen by the player and no contact details, and there is no chat.</p>
+        <p>Pocket Brawlers is a general audience game and is not directed at children under 13. We don't knowingly collect personal information from children. The online house (section 2.2) contains only a nickname and house name chosen by the player and no contact details, and there is no chat. Invites (section 2.6) are shared only by the player through their own apps.</p>
 
         <hr class="divider">
 
         <h2>5. Your Rights (GDPR)</h2>
         <p>We're based in Finland (EU). You can access, correct and delete your data:</p>
         <ul>
-            <li><strong>Online house:</strong> change your nickname and house name in the game, block or report houses, or delete your online house with its visits, friends list and blocks in Settings &rarr; Delete my online house (instant), or by email (section 7)</li>
+            <li><strong>Online house:</strong> change your nickname and house name in the game, block or report houses, or delete your online house with its visits, friends list, blocks and invite code in Settings &rarr; Delete my online house (instant), or by email (section 7)</li>
             <li><strong>Local save data:</strong> uninstalling the app or clearing its data deletes it from your device; the copies in your Android backup and Play Games saved games can be deleted in your Google Account settings</li>
             <li><strong>Advertising ID / ad personalization:</strong> manage it from your device's system settings</li>
             <li><strong>Purchase history:</strong> visible in your Google Play account</li>
@@ -124,7 +143,7 @@
         <hr class="divider">
 
         <h2>6. Data Retention</h2>
-        <p>Local save data stays on your device until you uninstall the app or clear its data. Its copies in your Android backup and Play Games saved games are kept under your Google account until you delete them. Play Games, AdMob and Play Billing data is retained according to Google's own policies. The online house, its friends list, blocks and reports are kept until you delete it; visits are deleted after 90 days. Usage statistics (section 2.4) are deleted automatically after 14 months.</p>
+        <p>Local save data stays on your device until you uninstall the app or clear its data. Its copies in your Android backup and Play Games saved games are kept under your Google account until you delete them. Play Games, AdMob and Play Billing data is retained according to Google's own policies. The online house, its friends list, blocks, reports and your invite code are kept until you delete it; visits are deleted after 90 days. An invite that was used but never completed (floor 3 not built) is deleted after 60 days, and completed invites 24 months after the reward was collected. Usage statistics (section 2.4) are deleted automatically after 14 months.</p>
 
         <hr class="divider">
 

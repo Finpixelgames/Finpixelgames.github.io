@@ -28,7 +28,7 @@
     <main>
         <p class="subtitle">Cubbles</p>
         <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: December 5, 2026</p>
+        <p class="updated">Last updated: December 11, 2026</p>
 
         <h2>1. Introduction</h2>
         <p>Cubbles is made by FinPixel Games, a Finnish game studio. This Privacy Policy explains what information Cubbles collects, why, and how you can control it.</p>
@@ -71,6 +71,15 @@
         </ul>
         <p>You can sign in, see achievements and leaderboards in Settings &rarr; Google Play Games, and manage your Play Games profile and saved games in your Google Account settings.</p>
 
+        <h3>2.6 Friend invites</h3>
+        <p>You can invite friends from the INVITE bubble on the Home screen or the Team screen. Nothing is sent for invites until you open the invite window, enter a friend's code, or install the game from a friend's invite link.</p>
+        <ul>
+            <li><strong>Your invite code:</strong> when you open the invite window, our server creates a short code for your online profile (section 2.2). The invite you share contains the code, your in-game name and a link to Cubbles on Google Play. You choose where to share it; the game only opens your phone's share menu (on PC the invite is copied to the clipboard).</li>
+            <li><strong>Invite link:</strong> when you install the game from a friend's link, Google Play's Install Referrer tells the game which code was in the link. The game reads it only on the first launches. You can also type a code yourself.</li>
+            <li><strong>What the server stores:</strong> which account used which code and when, whether the new player won level 5, and which rewards the inviter has collected. The inviter sees the new player's name when the reward arrives, and the new player sees the inviter's name.</li>
+        </ul>
+        <p>Invites are stored with Supabase in the EU together with the online profile (section 2.2) and are used only to give invite rewards. Deleting your online profile (Settings &rarr; Delete my online data) also deletes your invite code and removes your name from the invites you sent.</p>
+
         <hr class="divider">
 
         <h2>3. Third-Party Services</h2>
@@ -80,6 +89,16 @@
                 <td>Supabase (EU, Stockholm)</td>
                 <td>Teams, team chat, card trading, team and country leaderboards (section 2.2)</td>
                 <td>Random account ID, name, profile picture and frame, level, profile statistics, country, team, friends and friend requests, chat messages, card requests, Bubble Rush points and group, blocks, reports</td>
+            </tr>
+            <tr>
+                <td>Supabase (EU, Stockholm)</td>
+                <td>Friend invites (section 2.6)</td>
+                <td>Account ID, invite code, which code was used and when, whether the invite was completed, rewards collected</td>
+            </tr>
+            <tr>
+                <td>Google Play Install Referrer</td>
+                <td>Recognizing an install from a friend's invite link (section 2.6)</td>
+                <td>The invite code in the link, read on the first launches</td>
             </tr>
             <tr>
                 <td>Supabase (EU data center)</td>
@@ -107,14 +126,14 @@
         <hr class="divider">
 
         <h2>4. Children</h2>
-        <p>Cubbles is a general audience game and is not directed at children under 13. We don't knowingly collect personal information from children. The online profile (section 2.2) contains only a name chosen by the player and no contact details; team chat is filtered and every message can be reported or its sender blocked.</p>
+        <p>Cubbles is a general audience game and is not directed at children under 13. We don't knowingly collect personal information from children. The online profile (section 2.2) contains only a name chosen by the player and no contact details; team chat is filtered and every message can be reported or its sender blocked. Invites (section 2.6) are shared only by the player through their own apps.</p>
 
         <hr class="divider">
 
         <h2>5. Your Rights (GDPR)</h2>
         <p>We're based in Finland (EU). You can access, correct and delete your data:</p>
         <ul>
-            <li><strong>Online profile, team and chat:</strong> change your name and picture in the game, leave your team, remove friends, block or report players, or delete your online data in Settings &rarr; Delete my online data (instant), or by email (section 7)</li>
+            <li><strong>Online profile, team and chat:</strong> change your name and picture in the game, leave your team, remove friends, block or report players, or delete your online data, including your invite code, in Settings &rarr; Delete my online data (instant), or by email (section 7)</li>
             <li><strong>Local save data:</strong> uninstalling the app or clearing its data deletes it from your device; the copy in Play Games saved games can be deleted in your Google Account settings</li>
             <li><strong>Advertising ID / ad personalization:</strong> manage it from your device's system settings</li>
             <li><strong>Purchase history:</strong> visible in your Google Play account</li>
@@ -125,7 +144,7 @@
         <hr class="divider">
 
         <h2>6. Data Retention</h2>
-        <p>Local save data stays on your device until you uninstall the app or clear its data. Its copy in Play Games saved games is kept under your Google account until you delete it. Play Games, AdMob and Play Billing data is retained according to Google's own policies. Team chat messages, card requests and Bubble Rush points and groups are deleted after 30 days, friend requests after 14 days and reports after 90 days. Your friends list is kept with your online profile. Your online profile is kept until you delete it, or deleted automatically if the game hasn't connected for 14 months. Usage statistics (section 2.3) are deleted automatically after 14 months.</p>
+        <p>Local save data stays on your device until you uninstall the app or clear its data. Its copy in Play Games saved games is kept under your Google account until you delete it. Play Games, AdMob and Play Billing data is retained according to Google's own policies. Team chat messages, card requests and Bubble Rush points and groups are deleted after 30 days, friend requests after 14 days and reports after 90 days. Your friends list is kept with your online profile. Your online profile is kept until you delete it, or deleted automatically if the game hasn't connected for 14 months. Usage statistics (section 2.3) are deleted automatically after 14 months. An invite that was used but never completed is deleted after 60 days, and completed invites 24 months after the reward was collected. Your invite code is kept with your online profile until you delete it.</p>
 
         <hr class="divider">
 
