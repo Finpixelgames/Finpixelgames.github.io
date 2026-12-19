@@ -11,12 +11,12 @@
         gtag('js', new Date());
         gtag('config', 'G-5F76ZFMRRN');
     </script>
-    <title>Cubbles: Bubble Cube Puzzle | Closed Test | FinPixel Games</title>
-    <meta name="description" content="Join the Cubbles closed test on Android: spin the cube, launch bubbles and pop every color in a bright 3D puzzle.">
+    <title>Cubbles: Bubble Cube Puzzle | FinPixel Games</title>
+    <meta name="description" content="Cubbles is a free 3D puzzle on Android and Google Play Games on PC: spin the cube, launch bubbles and pop every color.">
     <link rel="canonical" href="https://finpixelgames.github.io/cubbles">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Cubbles: Bubble Cube Puzzle | Join the closed test">
-    <meta property="og:description" content="Spin the cube, launch bubbles and pop every color. Play it on Android before launch.">
+    <meta property="og:title" content="Cubbles: Bubble Cube Puzzle | Free on Google Play">
+    <meta property="og:description" content="Spin the cube, launch bubbles and pop every color. A bright, relaxing 3D puzzle, free on Google Play.">
     <meta property="og:url" content="https://finpixelgames.github.io/cubbles">
     <meta property="og:image" content="https://finpixelgames.github.io/cubbles/og_1024x500.jpg">
     <meta name="twitter:card" content="summary_large_image">
@@ -31,15 +31,17 @@
         .game { display: flex; gap: 18px; align-items: center; margin-bottom: 28px; }
         .game img { width: 88px; height: 88px; border-radius: 20px; flex: none; }
         .game p { color: var(--body); line-height: 1.5; }
-        .steps { list-style: none; display: grid; gap: 14px; margin: 28px 0; }
-        .steps li { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
-        .steps .n { font: 16px/1 var(--pixel); color: var(--accent); margin-bottom: 8px; }
-        .steps h2 { font-size: 1.2rem; margin: 0 0 6px; }
-        .steps p { color: var(--body); margin-bottom: 14px; line-height: 1.5; }
+        .video { position: relative; aspect-ratio: 16 / 9; margin: 28px 0; border-radius: 14px; overflow: hidden; background: #000; }
+        .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+        .features { list-style: none; display: grid; gap: 14px; margin: 28px 0; }
+        .features li { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+        .features .n { font: 16px/1 var(--pixel); color: var(--accent); margin-bottom: 8px; }
+        .features h2 { font-size: 1.2rem; margin: 0 0 6px; }
+        .features p { color: var(--body); line-height: 1.5; margin: 0; }
         .btn { display: inline-block; background: #FFCF2E; color: #1D2747; font-weight: 800; padding: 12px 20px; border-radius: 10px; }
         .btn:hover { text-decoration: none; filter: brightness(1.05); }
         .note { color: var(--muted); line-height: 1.6; }
-        .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 8px 0 4px; }
+        .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 28px 0; }
         .shots img { width: 100%; height: auto; border-radius: 12px; display: block; }
     </style>
 </head>
@@ -49,12 +51,40 @@
     </header>
 
     <main>
-        <p class="subtitle">CUBBLES: BUBBLE CUBE PUZZLE</p>
-        <h1>Join the closed test</h1>
+        <p class="subtitle">CUBBLES</p>
+        <h1>Bubble Cube Puzzle</h1>
         <div class="game" style="margin-top: 24px;">
             <img src="/cubbles-icon.png" alt="Cubbles icon">
-            <p>Spin the cube, launch bubbles and pop every color. A bright, relaxing 3D puzzle. Free on Android, now in closed testing before launch.</p>
+            <p>Spin the cube, launch bubbles and pop every color. A bright, relaxing 3D puzzle. Free on Android phones, tablets and Google Play Games on PC.</p>
         </div>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.finpixel.cubbles&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dcubbles_page">Get it on Google Play</a>
+
+        <div class="video">
+            <iframe src="https://www.youtube-nocookie.com/embed/xTwaiSPbj0I" title="Cubbles trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+
+        <ul class="features">
+            <li>
+                <div class="n">POP</div>
+                <h2>Launch a bubble around the cube</h2>
+                <p>A numbered bubble flies around the cube and pops the first block of its own color in every row and column. Turn the cube to pick the best side and keep your waiting slots free.</p>
+            </li>
+            <li>
+                <div class="n">LAYERS</div>
+                <h2>A new picture under every layer</h2>
+                <p>Clear a layer and a new picture appears underneath. Ice blocks, locks and keys, mystery and two-color bubbles, and Hard and Super Hard levels keep it fresh.</p>
+            </li>
+            <li>
+                <div class="n">COLLECT</div>
+                <h2>Cards, styles and the Pop Pass</h2>
+                <p>Win levels to collect cute cards and complete themed albums. Unlock animated name styles, frames and avatars, and claim rewards on the free and premium Pop Pass tracks.</p>
+            </li>
+            <li>
+                <div class="n">TEAMS</div>
+                <h2>Play together</h2>
+                <p>Join a team, chat and trade cards with your teammates, climb the weekend Bubble Rush leaderboard and invite your friends for rewards.</p>
+            </li>
+        </ul>
 
         <div class="shots">
             <img src="/cubbles/shot_1.jpg" alt="A cube of colorful blocks with bubbles flying around it" width="480" height="853" loading="lazy">
@@ -62,28 +92,8 @@
             <img src="/cubbles/shot_3.jpg" alt="Card collection" width="480" height="853" loading="lazy">
         </div>
 
-        <ol class="steps">
-            <li>
-                <div class="n">STEP 1</div>
-                <h2>Join the testers group</h2>
-                <p>Google Play only lets group members into the test. Sign in with the same Google account you use on your phone.</p>
-                <a class="btn" href="https://groups.google.com/g/cubbles-testers">Join the group</a>
-            </li>
-            <li>
-                <div class="n">STEP 2</div>
-                <h2>Become a tester</h2>
-                <p>Open the test page and tap "Become a tester".</p>
-                <a class="btn" href="https://play.google.com/apps/testing/com.finpixel.cubbles">Open test page</a>
-            </li>
-            <li>
-                <div class="n">STEP 3</div>
-                <h2>Install the game</h2>
-                <p>Install Cubbles from Google Play.</p>
-                <a class="btn" href="https://play.google.com/store/apps/details?id=com.finpixel.cubbles">Install on Google Play</a>
-            </li>
-        </ol>
-
-        <p class="note">If Google Play says the app is not found, wait a few minutes, or open the install link in a desktop browser and install it to your phone from there. Feedback is very welcome at <a href="mailto:finpixelgames@gmail.com">finpixelgames@gmail.com</a> or on the <a href="https://discord.gg/YcfeTgmAEG">FinPixel Games Discord</a>.</p>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.finpixel.cubbles&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dcubbles_page">Get it on Google Play</a>
+        <p class="note" style="margin-top: 24px;">Cubbles is free to play with optional ads and optional in-app purchases. Feedback is very welcome at <a href="mailto:finpixelgames@gmail.com">finpixelgames@gmail.com</a> or on the <a href="https://discord.gg/YcfeTgmAEG">FinPixel Games Discord</a>.</p>
         <p style="text-align: center; margin-top: 24px;"><a href="https://pixelpicked.com/game/66ON11uVJrT/cubbles-bubble-cube-puzzle" target="_blank" rel="noopener"><img src="https://api.pixelpicked.com/api/badges/66ON11uVJrT/live.png?theme=light" width="250" height="54" alt="Approved on PixelPicked"></a></p>
     </main>
 

@@ -14,10 +14,10 @@
       "id": "cubbles",
       "name": "Cubbles",
       "icon": "cubbles-icon.png",
-      "status": "test",
+      "status": "out",
       "desc": "Spin the cube, launch bubbles and pop every color. A bright, relaxing 3D puzzle.",
       "url": "cubbles.html",
-      "cta": "Join the closed test"
+      "released": "2026-12-19"
     },
     {
       "id": "sandrox",
