@@ -40,6 +40,8 @@
         .features p { color: var(--body); line-height: 1.5; margin: 0; }
         .btn { display: inline-block; background: #FFCF2E; color: #1D2747; font-weight: 800; padding: 12px 20px; border-radius: 10px; }
         .btn:hover { text-decoration: none; filter: brightness(1.05); }
+        .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+        .btn.demo { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 2px var(--accent); }
         .note { color: var(--muted); line-height: 1.6; }
         .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 28px 0; }
         .shots img { width: 100%; height: auto; border-radius: 12px; display: block; }
@@ -57,7 +59,10 @@
             <img src="/cubbles-icon.png" alt="Cubbles icon">
             <p>Spin the cube, launch bubbles and pop every color. A bright, relaxing 3D puzzle. Free on Android phones, tablets and Google Play Games on PC.</p>
         </div>
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.finpixel.cubbles&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dcubbles_page">Get it on Google Play</a>
+        <div class="btns">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.finpixel.cubbles&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dcubbles_page">Get it on Google Play</a>
+            <a class="btn demo" href="https://finpixelgames.itch.io/cubbles" target="_blank" rel="noopener">Play the demo in your browser</a>
+        </div>
 
         <div class="video">
             <iframe src="https://www.youtube-nocookie.com/embed/xTwaiSPbj0I" title="Cubbles trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -92,7 +97,10 @@
             <img src="/cubbles/shot_3.jpg" alt="Card collection" width="480" height="853" loading="lazy">
         </div>
 
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.finpixel.cubbles&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dcubbles_page">Get it on Google Play</a>
+        <div class="btns">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.finpixel.cubbles&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dcubbles_page">Get it on Google Play</a>
+            <a class="btn demo" href="https://finpixelgames.itch.io/cubbles" target="_blank" rel="noopener">Play the demo in your browser</a>
+        </div>
         <p class="note" style="margin-top: 24px;">Cubbles is free to play with optional ads and optional in-app purchases. Feedback is very welcome at <a href="mailto:finpixelgames@gmail.com">finpixelgames@gmail.com</a> or on the <a href="https://discord.gg/YcfeTgmAEG">FinPixel Games Discord</a>.</p>
         <p style="text-align: center; margin-top: 24px;"><a href="https://pixelpicked.com/game/66ON11uVJrT/cubbles-bubble-cube-puzzle" target="_blank" rel="noopener"><img src="https://api.pixelpicked.com/api/badges/66ON11uVJrT/live.png?theme=light" width="250" height="54" alt="Approved on PixelPicked"></a></p>
     </main>

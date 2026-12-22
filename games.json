@@ -31,7 +31,7 @@
     {
       "id": "beyond-orbit",
       "name": "Beyond Orbit",
-      "icon": "beyond-orbit-icon.png",
+      "icon": "beyond-orbit-icon.png?v=2",
       "status": "out",
       "released": "2026-06-19",
       "desc": "A space roguelike in an endless galaxy. Fight pirates and bosses, and blow up planets and suns.",
@@ -40,11 +40,11 @@
     {
       "id": "tier-one",
       "name": "TIER ONE",
-      "icon": "tier-one-icon.png",
+      "icon": "tier-one-icon.png?v=2",
       "status": "out",
       "released": "2026-09-05",
-      "desc": "Collect fighter cards, build your 3v3 squad, and battle opponents live.",
-      "url": "https://play.google.com/store/apps/details?id=com.finpixel.tierone"
+      "desc": "A 3v3 fighting card game. Read your rival, break their guard and win the round.",
+      "url": "tier-one.html"
     }
   ]
 }
