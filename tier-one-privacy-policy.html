@@ -54,7 +54,6 @@
             <li><strong>Friend list, faction membership, and trade offers</strong> with other players</li>
             <li>An <strong>optional avatar image</strong> if you choose to upload one</li>
             <li><strong>Friend invites</strong>: your invite code and how many friends joined with it. For a player who joins with a code: who invited them, when, and whether they have played their first match (the inviter's reward is given when they have). If you install the game from an invite link, the game reads the link's invite data once from Google Play (Install Referrer) on your device and sends only the invite code to our server. The invite link you share contains your invite code and username. The inviter sees the username of a friend who joined.</li>
-            <li><strong>Install source</strong>: where the install came from (for example Google Play search, our website or a social media post: only the source, medium and campaign name of the Google Play link, read once from Google Play Install Referrer). It is sent once, with a random device ID created by the game, and helps us see which channels bring players. For an install from an invite link we only record that it was an invite.</li>
         </ul>
         <p>Some of this (username, country, avatar, rating, win/loss record, faction) is <strong>visible to other players by design</strong>: TIER ONE has public rankings and an open trade marketplace. Chat messages are visible to whoever is in that channel or conversation.</p>
 
@@ -71,6 +70,19 @@
         <p>If you're signed in to Play Games on your device, TIER ONE uses it for achievements and leaderboards (rating, total wins and fighters collected). The game reports your achievement progress and these values from your TIER ONE account on our server. This involves your Play Games account's sign-in state, your Play Games gamer name and avatar, your scores and your achievement progress. Your gamer name, avatar and scores are shown to other players on the Play Games leaderboards. We don't see or store this ourselves. It's held by Google under your own Google account, and you can control your Play Games profile visibility in your Play Games settings. These Play Games leaderboards are separate from TIER ONE's in-game rankings in section 2.2.</p>
         <p><strong>Saved games:</strong> for guest accounts, TIER ONE stores the account ID and recovery key (section 2.1) in Play Games saved games, under your own Google account, so the game can sign you back in to the same guest account after a reinstall or on a new device. We don't see this copy ourselves. You can delete saved games in your Google Account's Play Games settings.</p>
 
+        <h3>2.7 Usage statistics</h3>
+        <p>To find out where the game is confusing, too hard or unbalanced, TIER ONE sends a small amount of usage statistics to our own server.</p>
+        <ul>
+            <li><strong>What is sent</strong>: a random device ID created by the game (not your advertising ID), the game version, where the install came from (for example Google Play search, our website or a social media post: only the source, medium and campaign name of the Google Play link, read once from Google Play Install Referrer), and game events: opening the game, which screen was open and for how long when the game goes to the background, starting as a guest and the country you chose, logging in, signing up, saving or recovering a guest account, asking for a password reset (not your email address), tutorial progress, matches finished (mode, result and number of rounds), packs opened, shop items viewed, purchase attempts and their result, event gifts, cards shown for other FinPixel games, and friend invites.</li>
+            <li><strong>Linked to your account</strong>: when you're signed in, these events are linked to your TIER ONE account. Events from before you sign in carry only the random device ID. For an install from an invite link we only record that it was an invite.</li>
+            <li><strong>How we use them</strong>: only to improve the game and to see which channels bring players. We never sell them or share them with advertisers.</li>
+            <li><strong>How long we keep them</strong>: at most 14 months. They are also deleted when you delete your account.</li>
+            <li><strong>Your choice</strong>: you can object to these statistics by contacting us (section 8).</li>
+        </ul>
+
+        <h3>2.8 Crash reports</h3>
+        <p>If the game crashes or runs into a serious error, it sends a crash report through Google Firebase Crashlytics so that we can fix the problem. A report contains technical information: what the game was doing when the error happened, device model, Android version, game version, memory and storage state, and a random installation ID created by Firebase. We don't add your username or email address to crash reports. Google keeps crash reports for 90 days.</p>
+
         <hr class="divider">
 
         <h2>3. Third-Party Services</h2>
@@ -79,12 +91,22 @@
             <tr>
                 <td>Supabase</td>
                 <td>Backend: authentication, database, realtime chat &amp; matchmaking</td>
-                <td>Email, username, country, gameplay data, chat content, connection IP</td>
+                <td>Email, username, country, gameplay data, chat content, usage statistics, connection IP</td>
             </tr>
             <tr>
                 <td>Google Firebase Cloud Messaging</td>
                 <td>Push notifications</td>
                 <td>Device push token</td>
+            </tr>
+            <tr>
+                <td>Google Firebase Crashlytics</td>
+                <td>Crash reports (section 2.8)</td>
+                <td>Technical crash data, device model, Android and game version, random installation ID</td>
+            </tr>
+            <tr>
+                <td>Google Play Install Referrer</td>
+                <td>Recognizing an install from an invite link (section 2.2) and where the install came from (section 2.7)</td>
+                <td>The Google Play link used for the install</td>
             </tr>
             <tr>
                 <td>Google AdMob</td>
@@ -126,7 +148,7 @@
         <ul>
             <li><strong>Access</strong> the personal data we hold about you: contact us (section 8)</li>
             <li><strong>Correct</strong> inaccurate data. Username, country, and avatar are editable in-app</li>
-            <li><strong>Delete your account</strong>: Settings → Delete Account (or see our <a href="/tier-one-delete-account.html">account deletion page</a> if you can't access the app) permanently and immediately removes your profile, cards, chat history, friends, faction membership, and match history. This cannot be undone.</li>
+            <li><strong>Delete your account</strong>: Settings → Delete Account (or see our <a href="/tier-one-delete-account.html">account deletion page</a> if you can't access the app) permanently and immediately removes your profile, cards, chat history, friends, faction membership, match history, and usage statistics. This cannot be undone.</li>
             <li><strong>Object to or restrict processing</strong>, or request a copy of your data: contact us</li>
             <li><strong>Play Games data</strong> (leaderboard scores, achievements, profile visibility): manage or delete it from your Google Account's Play Games settings</li>
         </ul>
@@ -134,7 +156,7 @@
         <hr class="divider">
 
         <h2>7. Data Retention</h2>
-        <p>We keep your account data for as long as your account exists. Deleting your account (Settings → Delete Account) removes it immediately and permanently. You're free to sign up again later with the same email as a brand-new account. The recovery key's hash is deleted together with the account, and the log of recovery attempts after 30 days. An unfinished friend invite (the friend never played a match) is deleted after 60 days and a finished one after 24 months, or with either player's account. Play Games data (section 2.6) is retained according to Google's own policies, under your Google account.</p>
+        <p>We keep your account data for as long as your account exists. Deleting your account (Settings → Delete Account) removes it immediately and permanently. You're free to sign up again later with the same email as a brand-new account. Usage statistics (section 2.7) are kept for at most 14 months and crash reports (section 2.8) for 90 days. The recovery key's hash is deleted together with the account, and the log of recovery attempts after 30 days. An unfinished friend invite (the friend never played a match) is deleted after 60 days and a finished one after 24 months, or with either player's account. Play Games data (section 2.6) is retained according to Google's own policies, under your Google account.</p>
 
         <hr class="divider">
 
