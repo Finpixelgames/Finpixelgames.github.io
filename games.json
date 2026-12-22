@@ -8,7 +8,7 @@
       "status": "out",
       "released": "2026-11-02",
       "desc": "Play real time 5v5 hockey yourself and live your whole career, from a 16 year old rookie to a legend.",
-      "url": "https://play.google.com/store/apps/details?id=com.finpixel.yourhockeycareer"
+      "url": "hockey.html"
     },
     {
       "id": "cubbles",
@@ -34,7 +34,7 @@
       "icon": "beyond-orbit-icon.png",
       "status": "out",
       "released": "2026-06-19",
-      "desc": "A space shooter in an endless galaxy. Fight pirates and bosses, and blow up planets and suns.",
+      "desc": "A space roguelike in an endless galaxy. Fight pirates and bosses, and blow up planets and suns.",
       "url": "beyond-orbit.html"
     },
     {
